@@ -26,9 +26,9 @@ VirusTotal показал только 1 сработку, из за отпра�
 
 > [!NOTE]
 >Скачать:
-
+>
 >https://github.com/ssskelet/schools.by-enhanced/releases
-
+>
 >Приложение самостоятельно обновляется при выходе новых версий
 
 
