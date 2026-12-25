@@ -25,11 +25,11 @@ VirusTotal показал только 1 сработку, из за отпра�
 <h1 id="1"></h1>
 
 > [!NOTE]
-Скачать:
+>Скачать:
 
-https://github.com/ssskelet/schools.by-enhanced/releases
+>https://github.com/ssskelet/schools.by-enhanced/releases
 
-Приложение самостоятельно обновляется при выходе новых версий
+>Приложение самостоятельно обновляется при выходе новых версий
 
 
 <h2 id="2"></h2>
